@@ -1,0 +1,8 @@
+--- marshmallow-2.21.0/docs/conf.py.orig	2020-03-05 13:45:30.000000000 +0100
++++ marshmallow-2.21.0/docs/conf.py	2025-12-13 22:46:45.826166843 +0100
+@@ -124,4 +124,4 @@ versionwarning_body_selector = "div.docu
+ 
+ # https://docs.readthedocs.io/en/latest/guides/adding-custom-css.html
+ def setup(app):
+-    app.add_stylesheet('css/versionwarning.css')
++    app.add_css_file('css/versionwarning.css')
