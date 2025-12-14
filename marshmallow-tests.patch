@@ -1,0 +1,11 @@
+--- marshmallow-4.1.1/tests/test_utils.py.orig	2025-12-05 23:55:23.374407500 +0100
++++ marshmallow-4.1.1/tests/test_utils.py	2025-12-14 11:43:39.460305780 +0100
+@@ -124,7 +124,7 @@ def test_from_timestamp_with_negative_va
+ 
+ def test_from_timestamp_with_overflow_value():
+     value = 9223372036854775
+-    with pytest.raises(ValueError, match=r"out of range|year must be in 1\.\.9999"):
++    with pytest.raises(ValueError, match=r"is too large|out of range|year must be in 1\.\.9999"):
+         utils.from_timestamp(value)
+ 
+ 
